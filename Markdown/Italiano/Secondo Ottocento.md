@@ -14,4 +14,4 @@ In questo contesto politico-economico variegato e mutevole, in alcune città del
 
 Queste caratteristiche di conflitto accomunano gli scapigliati agl'intellettuali romantici europei. Gli scapigliati non vengono ricordati per il valore intrinseco delle loro opere, ma per l'influenza che ebbe sull'arte successiva in italia, quella di un'avanguardia mancata, che non ha potuto concretizzare la sua ribellione in un'alternativa ben definita. La scapigliatura ha aperto le strade al decadentismo, nei contenuti, nella forma, nello stile e nel linguaggio, che a sua differenza ha avuto orizzonti e modelli chiari.
 
-
+I naturalisti francesi osservano e giudicano i fatti contemporanei perché ritengono che questo sia il primo passo per il cambiamento. I veristi siciliani invece si limitano a descrivere i fatti oggettivamente, perché credono che un giudizio falsifichi la realtà, che non può essere migliorata perché prevale nell'umanità la legge del più forte da millenni.

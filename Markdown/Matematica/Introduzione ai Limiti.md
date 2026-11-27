@@ -851,7 +851,7 @@ $$
 \lvert \sin x-\sin x_{0} \rvert <\varepsilon
 $$
 
-Dalle formule di prostaferesi
+Dalle formule di prostaferesi:
 
 $$
 \sin x-\sin x_{0}=2\cos \left( \frac{x+x_{0}}{2} \right)\sin\left( \frac{x-x_{0}}{2} \right)
@@ -908,7 +908,256 @@ $\mathbf{Lemma\ 5.}$
 
 Se $f$ è continua in $x_{0}$ e $f(x_{0}) \neq 0$, anche $g(x)=\frac{1}{f(x)}$ è continua in $x_{0}$.
 
+Poiché:
+
 ...
+
+$\mathbf{Definizione.}$
+
+Si dice che $L$ è il *limite per eccesso di* $f(x)$ *per* $x$ *che tende a* $x_{0}$ se e solo se:
+
+$$
+\forall \varepsilon > 0, \exists \delta >0\ ( 0<f(x)-L< \varepsilon \implies \lvert x-x_{0} \rvert <\delta)
+$$
+
+In breve, per ogni $x \in I_{\delta}(x_{0})$ avviene che $f(x)>L$. Si scrive che:
+
+$$
+\lim_{ x \to x_{0} } f(x)=L^{+}
+$$
+
+$\mathbf{Definizione.}$
+
+Si dice che $L$ è il *limite per difetto di* $f(x)$ *per* $x$ *che tende a* $x_{0}$ se e solo se:
+
+$$
+\forall \varepsilon > 0, \exists \delta >0\ ( 0<L-f(x)< \varepsilon \implies \lvert x-x_{0} \rvert <\delta)
+$$
+
+In breve, per ogni $x \in I_{\delta}(x_{0}), x \neq x_{0}$ avviene che $f(x)<L$. Si scrive che:
+
+$$
+\lim_{ x \to x_{0} } f(x)=L^{-}
+$$
+
+$\mathbf{Definzione.}$
+
+Si dice che $L$ è il *limite destro di* $f(x)$ *che tende a* $x_{0}$ se e solo che avviene che:
+
+$$
+\forall \varepsilon >0, \exists \delta >0\ (x_{0}< x< x_{0}+\delta \implies\lvert f(x)-L \rvert <\varepsilon)
+$$
+
+Si considera dunque non più l'intorno simmetrico di raggio $\delta$, ma l'intorno destro di raggio $\delta$ centrato in $x_{0}$:
+
+$$
+I^{+}_{\delta}(x_{0})= ]x_{0}; x_{0}+\delta[
+$$
+
+Si scrive che:
+
+$$
+\lim_{ x \to x_{0}^{+} } f(x)=L
+$$
+
+
+$\mathbf{Definzione.}$
+
+Si dice che $L$ è il *limite sinistro di* $f(x)$ *che tende a* $x_{0}$ se e solo che avviene che:
+
+$$
+\forall \varepsilon >0, \exists \delta >0\ (x_{0}-\delta< x< x_{0} \implies\lvert f(x)-L \rvert <\varepsilon)
+$$
+
+Si considera dunque non più l'intorno simmetrico di raggio $\delta$, ma l'intorno destro di raggio $\delta$ centrato in $x_{0}$:
+
+$$
+I^{-}_{\delta}(x_{0})= ]x_{0}-\delta; x_{0}[
+$$
+
+Analogamente, si scrive che:
+
+$$
+\lim_{ x \to x_{0}^{-} } f(x)=L
+$$
+
+$\mathbf{Definizione.}$
+
+Si dice che il limite di $x \to x_{0}$ è $+\infty$ se accade che:
+
+$$
+\forall M>0, \exists \delta >0(\lvert x-x_{0} \rvert < \delta \implies f(x)>M)
+$$
+
+Si scrive che:
+
+$$
+\lim_{ x \to x_{0} } f(x)=+\infty
+$$
+$\mathbf{Definizione.}$
+
+Si dice che il limite di $x \to x_{0}$ è $-\infty$ se accade che:
+
+$$
+\forall M>0, \exists \delta >0(\lvert x-x_{0} \rvert < \delta \implies f(x)<-M)
+$$
+
+Si scrive che:
+
+$$
+\lim_{ x \to x_{0} } f(x)=-\infty
+$$
+
+Quando accade che il limite della funzione in un punto è $\pm \infty$ si dice che la funzione *diverge positivamente* o *diverge negativamente* rispettivamente.
+
+$\mathbf{Considerazione.}$
+
+Se uno dei limiti destro o sinistro calcolati in $x_{0}$ diverge, ma i due limiti sono di segni discordi il limite in $x_{0}$ non esiste, nonostante esistano il limite destro e il limite sinistro. Un esempio è il caso di:
+
+$$
+\lim_{ x \to 0 } \frac{1}{x}
+$$
+Si vede che:
+
+$$
+\lim_{ x \to 0^{+} } \frac{1}{x}=+\infty
+$$
+
+Mentre:
+
+$$
+\lim_{ x \to 0^{-} } \frac{1}{x}= -\infty
+$$
+
+Diversamente, se i limiti sono entrambi infiniti, ma concordi, il limite in $x_{0}$ esiste e sarà $\pm \infty$.
+
+$\mathbf{Definizione.}$
+
+Data una funzione $f(x)$, se per un certo $x_{0}$ accade che:
+
+$$
+\lim_{ x \to x_{0}^{\pm} }f(x)=\pm \infty
+$$
+
+Si dice che la retta:
+
+$$
+x=x_{0}
+$$
+
+è un *asintoto verticale di* $f$ *in* $x_{0}$.
+
+$\mathbf{Definizione.}$
+
+Data una funzione $f$ definita in un intorno $I$ di $+\infty$, si definisce *limite finito di $x$ che tende a $+\infty$* quel numero reale $L$ per cui:
+
+$$
+\forall x \in I(\lvert f(x)-L \rvert < \varepsilon)
+$$
+
+Si può dire, equivalentemente, che:
+
+$$
+\forall \varepsilon >0, \exists \xi(\lvert f(x)-L \rvert <\varepsilon), \forall x > \xi
+$$
+
+Si scrive che:
+
+$$
+\lim_{ x \to +\infty } f(x)=L 
+$$
+
+$\mathbf{Definizione.}$
+
+Data una funzione $f$ definita in un intorno $I$ di $-\infty$, si definisce *limite finito di $x$ che tende a $-\infty$* quel numero reale $L$ per cui:
+
+$$
+\forall x \in I(\lvert f(x)-L \rvert < \varepsilon)
+$$
+
+Si può dire, equivalentemente, che:
+
+$$
+\forall \varepsilon >0, \exists \xi(\lvert f(x)-L \rvert <\varepsilon), \forall x < \xi
+$$
+
+Si scrive che:
+
+$$
+\lim_{ x \to -\infty } f(x)=L 
+$$
+
+Se  il limiti a $-\infty$ e $+\infty$ coincidono, si può scrivere brevemente che:
+
+$$
+\lim_{ x \to \pm\infty } f(x)=L
+$$
+$\mathbf{Definizione.}$
+
+Nel caso di una funzione $f$ il cui limite infinito è $L \in \mathbb{R}$, la retta:
+
+$$
+y=L
+$$
+
+è un *asintoto orizzontale di* $f$.
+
+$\mathbf{Definzione.}$
+
+Una funzione $f$ definita in un intorno $I$ di $+\infty$ ha *limite infinito per $x$ che tende a $+\infty$*, se e solo se accade che:
+
+$$
+\forall M>0, \exists \xi \in I(x> \xi \implies f(x)>M)
+$$
+
+Il limite è $-\infty$ se e solo se:
+
+$$
+\forall M>0, \exists \xi \in I(x>\xi \implies f(x)<-M)
+$$
+
+
+
+
+$\mathbf{Definizione.}$
+
+Una funzione $f$ definita in un intorno $I$ di $-\infty$ ha *limite infinito per $x$ che tende a $-\infty$*, se e solo se accade che:
+
+$$
+\forall M>0, \exists \xi \in I(x< \xi \implies f(x)>M)
+$$
+
+Il limite è $-\infty$ se e solo se:
+
+$$
+\forall M >0, \exists \xi \in I(x<\xi \implies f(x)<-M)
+$$
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
