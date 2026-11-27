@@ -1,4 +1,4 @@
-# Giacomo Leopardi
+ # Giacomo Leopardi
 
 Il primo dei poeti moderni in Italia è stato Giacomo Leopardi, che ha avuto un'influenza importante sui poeti del '900.
 
