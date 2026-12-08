@@ -59,30 +59,60 @@ $$
 \lvert f(x)-L \rvert < \frac{\varepsilon}{\lvert k \rvert }\qquad (1)^{*}
 $$
 
-Dato che, per ipotesi, $L$ è il limite di $f$ per $x \to x_{0}$, esiste un intorno di raggio $\delta$ per cui vale la $(1)^{*}$. Ripercorrendo i passaggi a ritroso, si vede che vale la $(1)$, quindi:
+Dato che, per ipotesi, $L$ è il limite di $f$ per $x \to x_{0}$, esiste un intorno di raggio $\delta > 0$ per cui vale la $(1)^{*}$. Ripercorrendo i passaggi a ritroso, si vede che vale la $(1)$, quindi:
 
 $$
-\lvert x-x_{0} \rvert <\delta \implies \lvert g(x)-kL \rvert < \varepsilon
+0<\lvert x-x_{0} \rvert <\delta \implies \lvert g(x)-kL \rvert < \varepsilon
 $$
 
 Se $k=0$:
 
 $$
-\lvert g(x)-kL \rvert <\varepsilon, \varepsilon>0
+g(x)=kf(x)=0; \qquad kL=0.
 $$
 
-$$
-\lvert kf(x)-kL \rvert <\varepsilon
-$$
-Cioè:
+Allora è vero che:
 
 $$
-\varepsilon>0
+\lvert g(x)-kL \rvert < \varepsilon
 $$
-Che è vero per ipotesi.
+
+
+E si ottiene che $\forall x$ nel dominio $D$ di $f$:
+
+$$
+\varepsilon> \lvert g(x)-kL \rvert 
+$$
+
+Che è chiaramente vero poiché:
+
+$$
+\lvert g(x)-kL \rvert =\lvert 0-0 \rvert =0
+$$
+
+ma
+
+$$
+\varepsilon> 0
+$$
+
+per ipotesi, quindi l'asserzione è giustificata. Allora basta scegliere un qualsiasi:
+
+$$
+\delta >0
+$$
+
+sufficientemente piccolo nel caso in cui $D$ è limitato e si otterrà:
+
+$$
+0< \lvert x-x_{0} \rvert < \delta \implies \lvert g(x)-kL \rvert < \varepsilon
+$$
+
 
 
 $\mathbf{Q.E.D.}\qquad\blacksquare$
+
+
 
 
 
