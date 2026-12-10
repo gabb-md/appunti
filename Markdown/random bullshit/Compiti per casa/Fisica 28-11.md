@@ -58,6 +58,71 @@ $$
 
 ---
 
+# Pagina 333
+
+$\Huge{\mathbf{Esercizio\ 1.}}$
+
+
+$$
+\sigma=\frac{q}{A}=\frac{q}{\pi R^{2}}=\frac{3.8 \times 10^{-9} \text{ C}}{\pi (0.14 \text{ m})^{2}} \approx 6.17 \times 10^{-8} \text{ C/m}^{2}
+$$
+
+
+
+$$
+E(r)= \frac{\sigma}{2\varepsilon_{0}}\left( 1- \frac{r}{\sqrt{ R^{2}+r^{2} }} \right)
+$$
+
+
+$$
+E(3 \text{ m})= \frac{6.17 \times 10^{-8} \text{ C/m}^{2}}{2 \cdot 8.854 \times 10^{-12} \text{ C}^{2} \text{/N} \cdot \text{m}^{2}}\left( 1-\frac{3 \text{ m}}{\sqrt{ (0.14\text{ m})^{2}+9 \text{ m}^{2} }} \right) \approx 3.8 \text{ N/C}
+$$
+
+
+
+$$
+E^*(3 \text{ m})=k \frac{q}{r^{2}}= 8.99 \times 10^{9} \text{ N} \cdot \text{m}^{2} \text{/C}^{2} \cdot \frac{3.8\times 10^{-9} \text{ C}}{(3 \text{ m})^{2}} \approx 3.8 \text{ N/C}
+$$
+
+
+$$
+E(0.001 \text{ m})= \frac{6.17 \times 10^{-8} \text{ C/m}^{2}}{2 \cdot 8.854 \times 10^{-12} \text{ C}^{2} \text{/N} \cdot \text{m}^{2}}\left( 1-\frac{0.001 \text{ m}}{\sqrt{ (0.14\text{ m})^{2}+(0.001 \text{ m})^{2} }} \right) \approx 3500 \text{ N/C}
+$$
+
+
+$$
+E^*(0.001 \text{ m})= \frac{\sigma}{2 \varepsilon_{0}} = \frac{6.17 \times 10^{-8} \text{ C/m}^{2}}{2 \cdot 8.854 \times 10^{-12} \text{C}^{2}\text{/N} \cdot \text{ m}^{2}} \approx 3500 \text{ N/C}
+$$
+
+
+
+$$
+E'=E^*-E= \frac{\sigma}{2\varepsilon_{0}}- \frac{\sigma}{2\varepsilon_{0}}\left( 1- \frac{r}{\sqrt{ R^{2}+r^{2} }} \right)= \frac{\sigma r}{2\varepsilon_{0}\sqrt{ R^{2}+r^{2} }}
+$$
+
+
+$$
+E'=\frac{E^*}{2} \\\\ \frac{\sigma r}{2\varepsilon_{0}\sqrt{ R^{2}+r^{2} }}= \frac{\sigma}{4\varepsilon_{0}}  \\\\ r= \frac{\sqrt{ R^{2}+r^{2} }}{2} \\\\4r^{2}=R^{2}+r^{2} \implies r= \frac{R}{\sqrt{ 3 }}
+$$
+
+$$
+ r=\frac{R}{\sqrt{ 3 }}= \frac{0.14 \text{ m}}{\sqrt{ 3 }} \approx 0.081 \text{ m}=8.1 \text{ cm}
+$$
+
+---
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
