@@ -18,6 +18,30 @@ $$
 
 ----
 
+$\Huge{\mathbf{Esercizio\ 60.}}$
+
+
+$$
+0.6 \frac{V}{R}= \frac{V}{R}\left( 1-e^{- \frac{t}{L/R}} \right)
+$$
+
+$$
+e^{-\frac{t}{L/R}}=0.4
+$$
+
+
+$$
+-\frac{t}{L/R}=\ln(0.4)
+$$
+
+$$
+L=-\frac{Rt}{\ln(0.4)}=- \frac{3\ \Omega \cdot 1.5 \times 10^{-3} \text{ s}}{\ln (0.4)} \approx 4.9 \times 10^{-3} \text{ H}= 4.9 \text{ mH}
+$$
+
+---
+
+
+
 
 
 
